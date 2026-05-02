@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Win a MacBook Neo (Citrus) — 4Deal.in April Giveaway 💻</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{--blue:#3B5EF6;--blue-l:#6B8AFF;--blue-xl:#93AAFF;--citrus:#C8E040;--lime:#A3D810;--teal:#40D8B0;--bg:#0A0C1A;--card:#10132A;--card-l:#181C38;--white:#F0F2FF;--gray:#6A70A0;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--white);overflow-x:hidden;}
+
+  .hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;position:relative;overflow:hidden;
+    background:radial-gradient(ellipse at 50% 40%,#1A2060 0%,var(--blue) 50%,#2A3AF0 80%);}
+  .hero::before{content:'';position:absolute;inset:0;background:repeating-conic-gradient(rgba(255,255,255,0.02) 0deg 10deg,transparent 10deg 20deg) center/100%;} 
+
+  .hero-brand{position:relative;z-index:2;font-family:'Space Mono',monospace;font-size:.7rem;font-weight:700;letter-spacing:3px;color:rgba(255,255,255,0.6);margin-bottom:.8rem;animation:fadeIn .8s ease .3s both;}
+  .hero h1{position:relative;z-index:2;font-size:clamp(2rem,6vw,3.5rem);font-weight:900;line-height:1.08;color:white;margin-bottom:.3rem;animation:slideUp .8s ease .5s both;}
+  .hero h1 .citrus{color:var(--citrus);}
+  .hero-sub{position:relative;z-index:2;font-size:.82rem;color:rgba(255,255,255,0.65);max-width:370px;line-height:1.6;margin:0 auto 2rem;animation:slideUp .8s ease .7s both;}
+
+  /* SVG MacBook */
+  .mac-container{position:relative;z-index:2;margin-bottom:2rem;animation:slideUp .8s ease .8s both;filter:drop-shadow(0 20px 50px rgba(0,0,0,0.4));}
+
+  .hero-info{position:relative;z-index:2;display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;animation:fadeIn .8s ease 1s both;}
+  .info-pill{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.15);border-radius:6px;padding:.35rem .7rem;font-size:.55rem;font-weight:600;color:rgba(255,255,255,0.8);}
+  .scroll-cue{position:relative;z-index:2;color:rgba(255,255,255,0.2);font-size:.62rem;letter-spacing:1px;margin-top:1.2rem;animation:fadeIn .8s ease 1.2s both,bounce 2s ease-in-out infinite 2.5s;}
+  .scroll-cue span{display:block;margin-top:.3rem;font-size:1.2rem;}
+  @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+  @keyframes slideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+
+  .section{position:relative;z-index:1;padding:4rem 1.5rem;}
+  .section-inner{max-width:700px;margin:0 auto;}
+
+  .entry-section{background:var(--card);}
+  .entry-card{background:var(--card-l);border-radius:20px;padding:2.5rem 2rem;border:1px solid rgba(59,94,246,0.15);position:relative;overflow:hidden;}
+  .entry-card::before{content:'💻';position:absolute;top:-5px;right:10px;font-size:7rem;opacity:.03;}
+  .entry-label{font-size:.65rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--blue-l);margin-bottom:.8rem;}
+  .entry-card h2{font-size:1.3rem;font-weight:800;margin-bottom:1rem;line-height:1.3;}
+  .entry-body{font-size:.84rem;line-height:1.8;color:var(--gray);}
+  .entry-body p{margin-bottom:1rem;}
+  .entry-body .hl{font-weight:700;color:var(--white);}
+  .entry-body .citrus{color:var(--citrus);font-weight:700;}
+
+  /* What I'd do */
+  .use-section{background:var(--bg);}
+  .use-section h2{font-size:clamp(1.5rem,4vw,2rem);font-weight:800;text-align:center;margin-bottom:2rem;}
+  .use-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+  .use-card{background:var(--card);border:1px solid rgba(255,255,255,0.04);border-radius:14px;padding:1.2rem;transition:transform .3s ease,border-color .3s ease;position:relative;overflow:hidden;}
+  .use-card:hover{transform:translateY(-4px);border-color:rgba(59,94,246,0.25);}
+  .use-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--blue),var(--citrus));transform:scaleX(0);transition:transform .4s ease;transform-origin:left;}
+  .use-card:hover::before{transform:scaleX(1);}
+  .use-emoji{font-size:1.3rem;margin-bottom:.4rem;display:block;}
+  .use-card h3{font-size:.78rem;font-weight:700;margin-bottom:.2rem;}
+  .use-card p{font-size:.65rem;color:var(--gray);line-height:1.5;}
+
+  /* Specs */
+  .specs-section{background:var(--card);}
+  .specs-section h2{font-size:clamp(1.5rem,4vw,2rem);font-weight:800;text-align:center;margin-bottom:2rem;}
+  .specs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
+  .spec{background:var(--bg);border:1px solid rgba(255,255,255,0.04);border-radius:12px;padding:1.1rem;text-align:center;transition:transform .3s ease,border-color .3s ease;}
+  .spec:hover{transform:translateY(-3px);border-color:var(--blue);}
+  .spec-val{font-family:'Space Mono',monospace;font-size:1rem;font-weight:700;color:var(--citrus);}
+  .spec-val.blue{color:var(--blue-l);}
+  .spec-label{font-size:.55rem;color:var(--gray);text-transform:uppercase;letter-spacing:1px;font-weight:600;margin-top:.15rem;}
+
+  /* Why me */
+  .why-section{background:var(--bg);}
+  .why-section h2{font-size:clamp(1.5rem,4vw,2rem);font-weight:800;text-align:center;margin-bottom:2rem;}
+  .why-list{display:flex;flex-direction:column;gap:.7rem;}
+  .why-item{display:flex;align-items:center;gap:1rem;background:var(--card);border:1px solid rgba(255,255,255,0.04);border-radius:12px;padding:.9rem 1.2rem;transition:transform .3s ease;}
+  .why-item:hover{transform:translateX(4px);}
+  .why-icon{font-size:1.2rem;min-width:28px;text-align:center;}
+  .why-item h3{font-size:.78rem;font-weight:600;}
+  .why-item p{font-size:.64rem;color:var(--gray);}
+
+  .cta{background:linear-gradient(160deg,var(--bg),#181C38 50%,rgba(59,94,246,0.08));text-align:center;padding:4rem 2rem;}
+  .cta-emoji{font-size:2.5rem;margin-bottom:1rem;}
+  .cta h2{font-size:clamp(1.3rem,4vw,1.7rem);font-weight:800;margin-bottom:.6rem;}
+  .cta p{color:var(--gray);max-width:400px;margin:0 auto 1.5rem;line-height:1.7;font-size:.8rem;}
+  .cta-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;}
+  .ctag{background:rgba(59,94,246,0.08);border:1px solid rgba(59,94,246,0.18);color:var(--blue-l);padding:.4rem 1rem;border-radius:6px;font-size:.68rem;font-weight:600;transition:all .3s ease;}
+  .ctag:hover{background:rgba(59,94,246,0.15);color:var(--white);}
+  .footer{background:#050718;text-align:center;padding:1.2rem;font-size:.55rem;color:rgba(106,112,160,0.2);}
+  .reveal{opacity:0;transform:translateY(25px);transition:opacity .6s ease,transform .6s ease;}
+  .reveal.visible{opacity:1;transform:translateY(0);}
+  @media(max-width:500px){.section{padding:3rem 1.2rem;}.use-grid{grid-template-columns:1fr 1fr;gap:.7rem;}.specs-grid{grid-template-columns:repeat(3,1fr);gap:.6rem;}}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-brand">4DEAL.IN</div>
+  <h1>MacBook Neo<br><span class="citrus">256GB Citrus</span></h1>
+  <p class="hero-sub">April highlight giveaway — one lucky follower wins a brand new MacBook Neo. India residents only.</p>
+
+  <!-- SVG MacBook -->
+  <div class="mac-container">
+    <svg width="260" height="170" viewBox="0 0 260 170" fill="none">
+      <!-- Screen body -->
+      <rect x="30" y="8" width="200" height="130" rx="8" fill="#2A2A2A"/>
+      <rect x="33" y="11" width="194" height="124" rx="6" fill="#333"/>
+      <!-- Screen -->
+      <rect x="38" y="16" width="184" height="114" rx="3" fill="#111"/>
+      <!-- Wallpaper - citrus gradient bars -->
+      <rect x="48" y="26" width="20" height="94" rx="10" fill="url(#bar1)"/>
+      <rect x="74" y="26" width="20" height="94" rx="10" fill="url(#bar2)"/>
+      <rect x="100" y="36" width="20" height="74" rx="10" fill="url(#bar3)"/>
+      <rect x="126" y="26" width="20" height="94" rx="10" fill="url(#bar4)"/>
+      <rect x="152" y="26" width="20" height="94" rx="10" fill="url(#bar5)"/>
+      <rect x="178" y="30" width="20" height="86" rx="10" fill="url(#bar6)"/>
+      <!-- Circles -->
+      <circle cx="115" cy="75" r="12" fill="url(#bar3)" opacity=".7"/>
+      <circle cx="90" cy="90" r="8" fill="url(#bar2)" opacity=".5"/>
+      <!-- Camera notch -->
+      <circle cx="130" cy="13" r="2" fill="#444"/>
+      <!-- Base/keyboard -->
+      <rect x="15" y="138" width="230" height="10" rx="3" fill="#D4D0C8"/>
+      <rect x="20" y="138" width="220" height="8" rx="2" fill="#E0DCD5"/>
+      <!-- Hinge -->
+      <rect x="100" y="136" width="60" height="4" rx="1" fill="#C0BCB5"/>
+      <!-- Trackpad hint -->
+      <rect x="95" y="141" width="70" height="4" rx="1" fill="#D8D4CD"/>
+      <!-- Gold bottom edge -->
+      <rect x="15" y="146" width="230" height="3" rx="1" fill="#C8B888"/>
+      <defs>
+        <linearGradient id="bar1" x1="58" y1="26" x2="58" y2="120" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#B8E030"/><stop offset="100%" stop-color="#40C8A0"/>
+        </linearGradient>
+        <linearGradient id="bar2" x1="84" y1="26" x2="84" y2="120" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#C8E840"/><stop offset="100%" stop-color="#50D0A0"/>
+        </linearGradient>
+        <linearGradient id="bar3" x1="110" y1="36" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#60E8C0"/><stop offset="100%" stop-color="#40B898"/>
+        </linearGradient>
+        <linearGradient id="bar4" x1="136" y1="26" x2="136" y2="120" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#D0F048"/><stop offset="100%" stop-color="#80E0A0"/>
+        </linearGradient>
+        <linearGradient id="bar5" x1="162" y1="26" x2="162" y2="120" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#E0F850"/><stop offset="100%" stop-color="#A0E880"/>
+        </linearGradient>
+        <linearGradient id="bar6" x1="188" y1="30" x2="188" y2="116" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#F0F0E0"/><stop offset="100%" stop-color="#C0E8A0"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+
+  <div class="hero-info">
+    <span class="info-pill">🇮🇳 India Only</span>
+    <span class="info-pill">📅 Apr 1–30</span>
+    <span class="info-pill">💻 256GB Citrus</span>
+    <span class="info-pill">🎲 Random Winner</span>
+  </div>
+  <div class="scroll-cue">My entry<span>↓</span></div>
+</section>
+
+<!-- Entry -->
+<section class="section entry-section">
+  <div class="section-inner">
+    <div class="entry-card reveal">
+      <div class="entry-label">Why I Want the MacBook Neo</div>
+      <h2>Because a QA automation engineer's tools should match the precision of their work.</h2>
+      <div class="entry-body">
+        <p>I write Selenium scripts, run Jenkins pipelines, debug TestNG failures, and build AI integrations — all on a machine that takes <span class="hl">45 seconds to open IntelliJ</span>. The MacBook Neo would change everything.</p>
+        <p>Apple silicon means <span class="citrus">instant compilation</span>, smooth multi-window workflows (IDE + browser + terminal + test reports), and battery life that survives my 10-hour work days without hunting for outlets. The <span class="hl">256GB</span> is perfect for my framework repos, test data, and development tools.</p>
+        <p>And that <span class="citrus">Citrus color</span>? It's the kind of laptop that says "I take my work seriously, but I also have taste." A QA engineer who shows up with a Citrus MacBook Neo to a demo meeting? That's confidence. 🍋</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- What I'd do -->
+<section class="section use-section">
+  <div class="section-inner">
+    <h2 class="reveal">What I'd Build on This MacBook</h2>
+    <div class="use-grid">
+      <div class="use-card reveal"><span class="use-emoji">🤖</span><h3>AI Test Framework</h3><p>Self-healing locators, smart failure analysis — all built faster on Apple silicon.</p></div>
+      <div class="use-card reveal"><span class="use-emoji">☕</span><h3>Java + Selenium</h3><p>Maven builds that finish before my chai gets cold. Finally.</p></div>
+      <div class="use-card reveal"><span class="use-emoji">🔄</span><h3>CI/CD Monitoring</h3><p>Jenkins + Docker + multiple browser tabs — no lag, no fan noise.</p></div>
+      <div class="use-card reveal"><span class="use-emoji">📊</span><h3>Test Reports</h3><p>Generate and review regression reports across all IPCWIRE clients.</p></div>
+      <div class="use-card reveal"><span class="use-emoji">🎓</span><h3>AWS + DSA Study</h3><p>Cloud Practitioner prep and coding practice — smooth multitasking.</p></div>
+      <div class="use-card reveal"><span class="use-emoji">📈</span><h3>Market Research</h3><p>Track mutual funds and equity portfolios on a beautiful Retina display.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Specs -->
+<section class="section specs-section">
+  <div class="section-inner">
+    <h2 class="reveal">MacBook Neo — The Specs</h2>
+    <div class="specs-grid reveal">
+      <div class="spec"><div class="spec-val">M-chip</div><div class="spec-label">Apple Silicon</div></div>
+      <div class="spec"><div class="spec-val blue">256GB</div><div class="spec-label">SSD Storage</div></div>
+      <div class="spec"><div class="spec-val">Retina</div><div class="spec-label">Display</div></div>
+      <div class="spec"><div class="spec-val blue">18hr</div><div class="spec-label">Battery Life</div></div>
+      <div class="spec"><div class="spec-val">Citrus</div><div class="spec-label">Color</div></div>
+      <div class="spec"><div class="spec-val blue">macOS</div><div class="spec-label">Ecosystem</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Why me -->
+<section class="section why-section">
+  <div class="section-inner">
+    <h2 class="reveal">Why I Deserve This</h2>
+    <div class="why-list">
+      <div class="why-item reveal"><span class="why-icon">💻</span><div><h3>10+ hours daily coding</h3><p>This MacBook would be used more in a week than most people use theirs in a month.</p></div></div>
+      <div class="why-item reveal"><span class="why-icon">🐌</span><div><h3>Current laptop is struggling</h3><p>45-second IDE startup. Fan sounds like a jet engine. IntelliJ crashes during large builds.</p></div></div>
+      <div class="why-item reveal"><span class="why-icon">🔧</span><div><h3>Tools that need power</h3><p>Selenium, Docker, Jenkins, Maven, multiple browsers — all running simultaneously.</p></div></div>
+      <div class="why-item reveal"><span class="why-icon">🍋</span><div><h3>Citrus matches my vibe</h3><p>Fresh, bold, different. Not another space gray. A statement piece for a statement engineer.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="cta-emoji">💻🍋</div>
+  <h2>April's Highlight, My Dream Machine</h2>
+  <p>A QA engineer from Chennai who'll put every Apple silicon core to work — building AI-powered test frameworks on a Citrus MacBook Neo. Pick me, @4deal.in!</p>
+  <div class="cta-tags">
+    <span class="ctag">@4deal.in</span>
+    <span class="ctag">#4DealIn</span>
+    <span class="ctag">#MacBookNeo</span>
+    <span class="ctag">#Giveaway</span>
+    <span class="ctag">#AprilHighlight</span>
+  </div>
+</section>
+
+<footer class="footer">Made with 💻 for the 4Deal.in MacBook Neo Giveaway — Ends April 30, 2026</footer>
+
+<script>
+const r=document.querySelectorAll('.reveal');
+const o=new IntersectionObserver(e=>{e.forEach((el,i)=>{if(el.isIntersecting){setTimeout(()=>el.target.classList.add('visible'),i*80);o.unobserve(el.target);}});},{threshold:.12});
+r.forEach(el=>o.observe(el));
+</script>
+</body>
+</html>
